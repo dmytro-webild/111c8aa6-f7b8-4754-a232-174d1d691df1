@@ -180,19 +180,19 @@ export default function LandingPage() {
           id: "p1",
           name: "Signature Bagnet Kawali",
           price: "$15.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-appetizing-dish-appetizing-dish-white-plate-dark-table_140725-122854.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-appetizing-dish-appetizing-dish-white-plate-dark-table_140725-122854.jpg?_wi=1",
         },
         {
           id: "p2",
           name: "Special Dinakdakan",
           price: "$12.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/pork-food-barbecue-roasted-baby_1203-4339.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pork-food-barbecue-roasted-baby_1203-4339.jpg?_wi=1",
         },
         {
           id: "p3",
           name: "Bagnet Sisig Fusion",
           price: "$14.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/sliced-meat-with-vegetables-inside-plate-dark-blue_140725-31929.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sliced-meat-with-vegetables-inside-plate-dark-blue_140725-31929.jpg?_wi=1",
         },
         {
           id: "p4",
@@ -277,7 +277,7 @@ export default function LandingPage() {
           quote: "The crisp is unparalleled! Definitely coming back.",
           tag: "Regular",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-cute-brunette-woman-taking-selfie-with-yellow-fresh-pepper-recording-video_1258-203777.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/chinese-vegetable-stew-tofu-with-berry-rice_1339-8179.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chinese-vegetable-stew-tofu-with-berry-rice_1339-8179.jpg?_wi=1",
           imageAlt: "happy customer dining restaurant",
         },
         {
@@ -299,7 +299,7 @@ export default function LandingPage() {
           quote: "I love how creamy and spicy it is. Excellent!",
           tag: "Foodie",
           avatarSrc: "http://img.b2bpic.net/free-photo/business-people-dining-together-concept_53876-26275.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-appetizing-dish-appetizing-dish-white-plate-dark-table_140725-122854.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-appetizing-dish-appetizing-dish-white-plate-dark-table_140725-122854.jpg?_wi=2",
           imageAlt: "happy customer dining restaurant",
         },
         {
@@ -310,7 +310,7 @@ export default function LandingPage() {
           quote: "Always leave with a happy, full belly.",
           tag: "Family",
           avatarSrc: "http://img.b2bpic.net/free-photo/friends-eating-restaurant_23-2148006623.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/pork-food-barbecue-roasted-baby_1203-4339.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pork-food-barbecue-roasted-baby_1203-4339.jpg?_wi=2",
           imageAlt: "happy customer dining restaurant",
         },
         {
@@ -321,7 +321,7 @@ export default function LandingPage() {
           quote: "Fresh ingredients and amazing service.",
           tag: "Regular",
           avatarSrc: "http://img.b2bpic.net/free-photo/women-eating-traditional-italian-pizza-together_52683-110888.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/sliced-meat-with-vegetables-inside-plate-dark-blue_140725-31929.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sliced-meat-with-vegetables-inside-plate-dark-blue_140725-31929.jpg?_wi=2",
           imageAlt: "happy customer dining restaurant",
         },
       ]}
@@ -367,7 +367,7 @@ export default function LandingPage() {
       title="Visit Pam's Bagnet"
       description="Located in the heart of the city. Join us today for a crispy experience."
       mediaAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/chinese-vegetable-stew-tofu-with-berry-rice_1339-8179.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/chinese-vegetable-stew-tofu-with-berry-rice_1339-8179.jpg?_wi=2"
     />
   </div>
 

@@ -53,7 +53,7 @@ export default function LandingPage() {
           id: "contact",
         },
       ]}
-      brandName="Pam's Bagnet"
+      brandName="Pam's Bagnet Kawali & Dinakdakan"
     />
   </div>
 
@@ -66,11 +66,11 @@ export default function LandingPage() {
       description="Experience the legendary crisp and flavor of traditional Filipino comfort food crafted with love."
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/couple-enjoying-food-restaurant_23-2149269179.jpg",
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CQu1640CxD136eGvFtw87Qum1k/uploaded-1776332792873-auwwddg3.jpg",
           alt: "Customer",
         },
         {
-          src: "http://img.b2bpic.net/free-photo/back-view-people-sitting-table_23-2150124807.jpg",
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CQu1640CxD136eGvFtw87Qum1k/uploaded-1776332932635-ltvf2kzg.png",
           alt: "Customer",
         },
         {
@@ -179,26 +179,26 @@ export default function LandingPage() {
         {
           id: "p1",
           name: "Signature Bagnet Kawali",
-          price: "$15.00",
+          price: "₱160.00",
           imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-appetizing-dish-appetizing-dish-white-plate-dark-table_140725-122854.jpg?_wi=1",
         },
         {
           id: "p2",
           name: "Special Dinakdakan",
-          price: "$12.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/pork-food-barbecue-roasted-baby_1203-4339.jpg?_wi=1",
+          price: "₱160.00",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CQu1640CxD136eGvFtw87Qum1k/uploaded-1776332932635-ltvf2kzg.png",
         },
         {
           id: "p3",
-          name: "Bagnet Sisig Fusion",
-          price: "$14.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/sliced-meat-with-vegetables-inside-plate-dark-blue_140725-31929.jpg?_wi=1",
+          name: "Crispy Bagnet Sisig",
+          price: "₱160.00",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CQu1640CxD136eGvFtw87Qum1k/uploaded-1776333290522-sfe0co0a.jpg",
         },
         {
           id: "p4",
           name: "Crispy Pork Kare-Kare",
           price: "$18.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/vanilla-flavored-sliced-sweet-rolls-white-plate_114579-83627.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CQu1640CxD136eGvFtw87Qum1k/uploaded-1776333290522-sfe0co0a.jpg",
         },
         {
           id: "p5",
